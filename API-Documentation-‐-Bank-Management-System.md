@@ -80,7 +80,8 @@ Possible Status Codes :
 - 401 Unauthorized: The provided account number or password is incorrect.
 - 404 Not Found: The user's account was not found.
 
-### 2 Error Handling: The API implements global exception handling for the following scenarios:
+## 2 Error Handling : 
+**Introduction :** The API implements global exception handling for the following scenarios:
 
 - **NotFoundException :** Returns 404 Not Found with an error message.
 - **UnauthorizedException :** Returns 401 Unauthorized with an error message.
