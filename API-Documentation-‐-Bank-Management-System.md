@@ -10,7 +10,7 @@
 
 ## 1. User Endpoints
 1.1 **Register User**
-- EndPoint : api/users/register
+- EndPoint : `api/users/register`
 - Method : `POST`
 - Request Body : 
 ```
@@ -42,8 +42,8 @@ Possible Status Codes :
 - 404 Not Found: The user's account was not found.
 
 1.2 **Get User Details**
-- Endpoint: /api/xyz/user
-- Method: GET
+- Endpoint: `/api/xyz/user`
+- Method: `GET`
 - Authorization: Bearer Token
 - Description: Retrieves details of the authenticated user.
 - Response:
@@ -53,3 +53,35 @@ Possible Status Codes:
 - 200 OK: The user details were successfully retrieved.
 - 401 Unauthorized: The user is not authenticated. Please ensure you include a valid bearer token in the request header.
 - 404 Not Found: The user's account was not found.
+
+1.3 Login
+- Endpoint: `/api/users/login`
+- Method: `POST`
+- Request Body :
+```
+{
+    "accountNumber": "236480",
+    "password": "secretpassword"
+}
+```
+- Description: Logs in the user with the provided account number and password.
+- Response :
+  - Status Code : 200 OK
+  - Body :
+```
+{
+    "token": "[JWT_TOKEN]"
+}
+```
+
+Possible Status Codes :
+- 200 OK: The login was successful, and a JWT token is provided in the response body.
+- 400 Bad Request: The request body is missing or invalid.
+- 401 Unauthorized: The provided account number or password is incorrect.
+- 404 Not Found: The user's account was not found.
+
+2 Error Handling: The API implements global exception handling for the following scenarios:
+
+- **NotFoundException :** Returns 404 Not Found with an error message.
+- **UnauthorizedException :** Returns 401 Unauthorized with an error message.
+- **InsufficientBalanceException :** Returns 400 Bad Request with an error message.
