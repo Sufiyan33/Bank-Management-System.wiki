@@ -22,3 +22,21 @@
     "phone_number": "134566690"
 }
 ```
+- Description: Registers a new user with the provided details.
+- Response : 
+  - Status code : 200 Ok
+  - Body : 
+```
+{
+    "name": "abcd",
+    "email": "abcs@gmail.com",
+    "accountNumber": "236480",
+    "IFSC_code": "[IFSC_CODE]",
+    "branch": "[BRANCH]",
+    "account_type": "[ACCOUNT_TYPE]"
+}
+```
+Possible Status Codes :
+- 200 OK: The user was successfully registered.
+- 400 Bad Request: The request body is missing or invalid.
+- 404 Not Found: The user's account was not found.
