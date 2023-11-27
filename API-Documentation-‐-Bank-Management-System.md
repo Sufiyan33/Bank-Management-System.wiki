@@ -9,7 +9,7 @@
 **Base URL :** `http://Localhost:8081`
 
 ## 1. User Endpoints
-### 1.1 **Register User**
+### 1.1 Register User
 - EndPoint : `api/users/register`
 - Method : `POST`
 - Request Body : 
@@ -41,7 +41,7 @@ Possible Status Codes :
 - 400 Bad Request: The request body is missing or invalid.
 - 404 Not Found: The user's account was not found.
 
-### 1.2 **Get User Details**
+### 1.2 Get User Details
 - Endpoint: `/api/xyz/user`
 - Method: `GET`
 - Authorization: Bearer Token
