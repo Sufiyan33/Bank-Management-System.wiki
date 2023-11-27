@@ -1,4 +1,5 @@
-**Introduction** : The Bank management System allows user to perform various banking operation like managing accounts, fund transfer, balance checking & other transactions. This post will provide detail explanation of each end point which I used in this application Like - * parameters
+**Introduction** : The Bank management System allows user to perform various banking operation like managing accounts, fund transfer, balance checking & other transactions. This post will provide detail explanation of each end point which I used in this application Like
+* parameters
 * Request
 * Response & status code
 * Authentication.
