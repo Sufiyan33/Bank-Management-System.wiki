@@ -8,6 +8,16 @@
 
 **Base URL :** `http://Localhost:8081`
 
-## Account Endpoints
-
-
+## 1. User Endpoints
+- 1.1 **Register User**
+- EndPoint : api/users/register
+- Method : `POST`
+- Request Body : 
+  ```{
+    "name": "Abcd",
+    "password": "secretpassword",
+    "email": "abcs@gmail.com",
+    "address": "1st Street",
+    "phone_number": "134566690"
+}
+```
