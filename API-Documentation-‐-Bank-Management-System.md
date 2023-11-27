@@ -13,7 +13,7 @@
 - EndPoint : api/users/register
 - Method : `POST`
 - Request Body : 
-```
+;;;
 {
     "name": "Abcd",
     "password": "secretpassword",
@@ -21,4 +21,4 @@
     "address": "1st Street",
     "phone_number": "134566690"
 }
-```
+;;;
