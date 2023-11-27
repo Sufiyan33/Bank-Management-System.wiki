@@ -13,11 +13,10 @@
 - EndPoint : api/users/register
 - Method : `POST`
 - Request Body : 
-  ```json
-{
+  ```json{
     "name": "Abcd",
     "password": "secretpassword",
     "email": "abcs@gmail.com",
     "address": "1st Street",
-    "phone_number": "134566690"}
-```
+    "phone_number": "134566690"
+}```
