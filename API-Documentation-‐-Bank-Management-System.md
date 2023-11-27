@@ -9,7 +9,7 @@
 **Base URL :** `http://Localhost:8081`
 
 ## 1. User Endpoints
-- 1.1 **Register User**
+1.1 **Register User**
 - EndPoint : api/users/register
 - Method : `POST`
 - Request Body : 
