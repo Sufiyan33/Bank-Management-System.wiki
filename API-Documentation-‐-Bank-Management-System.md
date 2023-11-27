@@ -54,7 +54,7 @@ Possible Status Codes:
 - 401 Unauthorized: The user is not authenticated. Please ensure you include a valid bearer token in the request header.
 - 404 Not Found: The user's account was not found.
 
-1.3 Login
+### 1.3 Login
 - Endpoint: `/api/users/login`
 - Method: `POST`
 - Request Body :
