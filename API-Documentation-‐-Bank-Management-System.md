@@ -40,3 +40,16 @@ Possible Status Codes :
 - 200 OK: The user was successfully registered.
 - 400 Bad Request: The request body is missing or invalid.
 - 404 Not Found: The user's account was not found.
+
+1.2 **Get User Details**
+- Endpoint: /api/xyz/user
+- Method: GET
+- Authorization: Bearer Token
+- Description: Retrieves details of the authenticated user.
+- Response:
+  - Status Code: 200 OK
+  - Body: User details object.
+Possible Status Codes:
+- 200 OK: The user details were successfully retrieved.
+- 401 Unauthorized: The user is not authenticated. Please ensure you include a valid bearer token in the request header.
+- 404 Not Found: The user's account was not found.
