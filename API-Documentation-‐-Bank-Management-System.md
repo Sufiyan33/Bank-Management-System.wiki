@@ -91,8 +91,8 @@ Possible Status Codes :
   - Status Code: 200 OK
 
 ### 2.2. Create PIN
-- Endpoint: /api/account/pin/create
-- Method: POST
+- Endpoint: `/api/account/pin/create`
+- Method: `POST`
 - Authorization: Bearer Token
 - Description: Creates a new PIN for the user's account.
 - Response:
@@ -104,6 +104,43 @@ Possible Status Codes :
   - 404 Not Found: The user's account was not found.
 
 ### 2.3 Update PIN
+- Endpoint: `/api/account/pin/update`
+- Method: `GET`
+- Authorization: Bearer Token
+- Description: Updates the existing PIN for the user's account.
+- Response:
+  - Status Code: 200 OK
+- Possible Status Codes:
+  - 200 OK: The PIN was successfully updated.
+  - 400 Bad Request: The request body is missing or invalid.
+  - 401 Unauthorized: The user is not authenticated, the provided password is incorrect, or the old PIN is incorrect. Please ensure you include a valid bearer token in the request header.
+  - 404 Not Found: The user's account was not found.
+
+### 2.4 Withdraw
+- Endpoint: `/api/account/withdraw`
+- Method: `POST`
+- Authorization: Bearer Token
+- Description: Withdraws the specified amount from the user's account.
+- Response:
+  - Status Code: 200 OK
+- Possible Status Codes:
+  - 200 OK: The cash withdrawal was successful.
+  - 400 Bad Request: The request body is missing or invalid, or the account does not have sufficient balance.
+  - 401 Unauthorized: The user is not authenticated or the provided PIN is incorrect. Please ensure you include a valid bearer token in the request header.
+  - 404 Not Found: The user's account was not found.
+
+### 2.5 Deposit
+- Endpoint: `/api/account/deposit`
+- Method: `POST`
+- Authorization: Bearer Token
+- Description: Deposits the specified amount into the user's account.
+- Response:
+  - Status Code: 200 OK
+- Possible Status Codes:
+  - 200 OK: The cash deposit was successful.
+  - 400 Bad Request: The request body is missing or invalid.
+  - 401 Unauthorized: The user is not authenticated or the provided PIN is incorrect. Please ensure you include a valid bearer token in the request header.
+  - 404 Not Found: The user's account was not found.
 
 ## 3 Error Handling : 
 **Introduction :** The API implements global exception handling for the following scenarios:
