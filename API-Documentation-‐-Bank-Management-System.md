@@ -187,7 +187,7 @@ Possible Status Codes :
   - 200 OK: The account details were successfully retrieved.
   - 401 Unauthorized: The user is not authenticated.
 
-## 3 Error Handling : 
+## 3. Error Handling 
 **Introduction :** The API implements global exception handling for the following scenarios:
 
 - **NotFoundException :** Returns 404 Not Found with an error message.
