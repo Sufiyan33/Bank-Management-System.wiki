@@ -142,6 +142,51 @@ Possible Status Codes :
   - 401 Unauthorized: The user is not authenticated or the provided PIN is incorrect. Please ensure you include a valid bearer token in the request header.
   - 404 Not Found: The user's account was not found.
 
+### 2.6 Fund Transfer
+- Endpoint: `/api/account/fund-transfer`
+- Method: `POST`
+- Authorization: Bearer Token
+- Description: Transfers the specified amount to another user's account.
+- Request Body:
+```
+{
+    "amount": 10.0,
+    "pin": "4321",
+    "targetAccountNumber": "556704"
+}
+```
+- Response:
+  - Status Code: 200 OK
+- Possible Status Codes:
+  - 200 OK: The fund transfer was successful.
+  - 400 Bad Request: The request body is missing or invalid, or the account does not have sufficient balance.
+  - 401 Unauthorized: The user is not authenticated or the provided PIN is incorrect. Please ensure you include a valid bearer token in the request header.
+  - 404 Not Found: The user's source or target account was not found.
+
+### 2.7 Transactions
+- Endpoint: `/api/account/transactions`
+- Method: `GET`
+- Authorization: Bearer Token
+- Description: Retrieves the list of transactions for the user's account.
+- Response:
+  - Status Code: 200 OK
+  - Body: List of transaction objects.
+- Possible Status Codes:
+  - 200 OK: The list of transactions was successfully retrieved.
+  - 401 Unauthorized: The user is not authenticated. Please ensure you include a valid bearer token in the request header.
+
+### 2.8 Account Details
+- Endpoint: `/api/dashboard/account`
+- Method: `GET`
+- Authorization: Bearer Token
+- Description: Retrieves details of the user's account.
+- Response:
+  - Status Code: 200 OK
+  - Body: Account details object..
+- Possible Status Codes:
+  - 200 OK: The account details were successfully retrieved.
+  - 401 Unauthorized: The user is not authenticated.
+
 ## 3 Error Handling : 
 **Introduction :** The API implements global exception handling for the following scenarios:
 
