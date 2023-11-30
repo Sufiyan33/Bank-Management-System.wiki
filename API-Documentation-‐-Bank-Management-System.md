@@ -81,29 +81,29 @@ Possible Status Codes :
 - 404 Not Found: The user's account was not found.
 
 ## 2. Account Endpoints
-2.1. Check PIN Created
-     - Endpoint: `/api/account/pin/check`
-     - Method: `GET`
-     - Authorization: Bearer Token
-     - Response Body: None
-     - Description: Checks if a PIN has been created for the user's account.
-     - Response:
-       - Status Code: 200 OK
+### 2.1. Check PIN Created
+- Endpoint: `/api/account/pin/check`
+- Method: `GET`
+- Authorization: Bearer Token
+- Response Body: None
+- Description: Checks if a PIN has been created for the user's account.
+- Response:
+  - Status Code: 200 OK
 
-2.2. Create PIN
-     - Endpoint: /api/account/pin/create
-     - Method: POST
-     - Authorization: Bearer Token
-     - Description: Creates a new PIN for the user's account.
-     - Response:
-       - Status Code: 200 OK
-     - Possible Status Codes:
-       - 200 OK: The PIN was successfully created.
-       - 400 Bad Request: The request body is missing or invalid.
-       - 401 Unauthorized: The user is not authenticated or the provided password is incorrect. Please ensure you include a valid bearer           token in the request header.
-       - 404 Not Found: The user's account was not found.
+### 2.2. Create PIN
+- Endpoint: /api/account/pin/create
+- Method: POST
+- Authorization: Bearer Token
+- Description: Creates a new PIN for the user's account.
+- Response:
+  - Status Code: 200 OK
+- Possible Status Codes:
+  - 200 OK: The PIN was successfully created.
+  - 400 Bad Request: The request body is missing or invalid.
+  - 401 Unauthorized: The user is not authenticated or the provided password is incorrect. Please ensure you include a valid bearer           token in the request header.
+  - 404 Not Found: The user's account was not found.
 
-2.3 Update PIN
+### 2.3 Update PIN
 
 ## 3 Error Handling : 
 **Introduction :** The API implements global exception handling for the following scenarios:
